@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexis Rich | Portfolio & Resume</title>
+    <style>
+        :root {
+            --primary: #002b49;
+            --secondary: #0076a8;
+            --accent: #f26a36;
+            --bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-dark: #2c3e50;
+            --text-muted: #6c757d;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 3rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 1rem 1.25rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        nav a:hover {
+            background-color: var(--secondary);
+            color: #ffffff;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .item {
+            margin-bottom: 1.5rem;
+        }
+
+        .item:last-child {
+            margin-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-bottom: 0.25rem;
+        }
+
+        .role {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .company {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+
+        .meta {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        ul {
+            margin: 0.5rem 0 0 0;
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+            color: #4a5568;
+        }
+
+        .edu-details {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .edu-sub {
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .item-header {
+                flex-direction: column;
+            }
+            .meta {
+                white-space: normal;
+                margin-top: 0.2rem;
+                margin-bottom: 0.4rem;
+            }
+            nav {
+                flex-wrap: wrap;
+            }
+            nav a {
+                padding: 0.75rem 0.75rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Alexis Rich</h1>
+        <p>Finance Major | Business Analytics Minor</p>
+    </header>
+
+    <nav>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#service">Service</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span class="company">University of Dayton</span>
+                    <span class="meta">Dayton, OH | Expected May 2027</span>
+                </div>
+                <div class="edu-details">Bachelor of Science in Business Administration</div>
+                <div class="edu-sub">Major: Finance | Minor: Business Analytics</div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Work Experience</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">Finance/Supply Chain Intern</span> — 
+                        <span class="company">Rich Products</span>
+                    </div>
+                    <span class="meta">Buffalo, NY | June 2026 – August 2026</span>
+                </div>
+                <ul>
+                    <li>Transformed Excel data into Power BI dashboards for the ROCS (Reinvent Our Cost Structure) initiative.</li>
+                    <li>Tracked cost-savings goals, actual savings, and pipeline savings to measure progress toward annual targets.</li>
+                    <li>Created clear data visualizations to help cross-functional departments understand cost-savings performance.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">UD Operations Manager</span> — 
+                        <span class="company">Center for Student Involvement</span>
+                    </div>
+                    <span class="meta">Dayton, OH | January 2025 – Present</span>
+                </div>
+                <ul>
+                    <li>Coordinate daily operations and assist with event setup and logistics, ensuring smooth execution of activities.</li>
+                    <li>Support facility management by monitoring room usage, maintaining supplies, and troubleshooting equipment issues.</li>
+                    <li>Collaborate with team members to provide exceptional customer service, addressing student and staff inquiries and resolving concerns promptly.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">Front-End & Cheese Shop Associate</span> — 
+                        <span class="company">Wegmans</span>
+                    </div>
+                    <span class="meta">Buffalo, NY | February 2019 – Present</span>
+                </div>
+                <ul>
+                    <li>Oversee inventory levels by regularly assessing stock and implementing reorder strategies to ensure product availability.</li>
+                    <li>Schedule and coordinate timely shipments to maintain optimal inventory flow and minimize stockouts.</li>
+                    <li>Engage with customers to understand their needs and provide tailored recommendations, building rapport and trust.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="leadership">
+            <h2>Leadership and Involvement</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">Director of Finance & Housing / Director of Programming & Events</span> — 
+                        <span class="company">Alpha Phi Sorority</span>
+                    </div>
+                    <span class="meta">Dayton, OH | January 2024 – Present</span>
+                </div>
+                <ul>
+                    <li>Manage chapter finances, manage budgets, and maintain financial records to support operations and events.</li>
+                    <li>Oversee housing logistics and coordinate event planning, ensuring seamless execution of social, philanthropic, and professional programs.</li>
+                    <li>Enhance member engagement by organizing impactful events and collaborating with leadership on strategic initiatives.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">NYS Real Estate License Student Intern</span> — 
+                        <span class="company">Nichol City Realty Intern</span>
+                    </div>
+                    <span class="meta">Buffalo, NY | August 2022 – January 2023</span>
+                </div>
+                <ul>
+                    <li>Assisted and observed a licensed real estate agent during client interactions, real estate transactions, open houses, and property showings.</li>
+                    <li>Engaged in extensive self-study through accredited online courses, focusing on real estate principles, laws, and ethics to prepare for the New York State Real Estate Exam.</li>
+                    <li>Used Excel to organize client data and manage workflow efficiency, contributing to team goals.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">Office Assistant Intern</span> — 
+                        <span class="company">The Summit Center</span>
+                    </div>
+                    <span class="meta">Buffalo, NY | June 2021 – August 2021</span>
+                </div>
+                <ul>
+                    <li>Transitioned physical records into a digital format, improving accuracy and efficiency in record-keeping.</li>
+                    <li>Led a cost-analysis project for document shredding services, researching vendors and selecting the most cost-effective solution.</li>
+                    <li>Participated in team meetings, contributing to task planning and workflow optimization.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="service">
+            <h2>Service Activities</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">Volunteer Educator</span> — 
+                        <span class="company">Teaching English In Poland</span>
+                    </div>
+                    <span class="meta">Kraków, Poland | June 2024 – August 2024</span>
+                </div>
+                <ul>
+                    <li>Instruct English language skills to K-12 students, fostering an interactive and supportive learning environment through engaging activities, games, and discussions.</li>
+                    <li>Enhance cross-cultural communication skills by effectively connecting with non-English-speaking students and adapting teaching methods to suit diverse learning needs.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <div>
+                        <span class="role">Volunteer Leader</span> — 
+                        <span class="company">Christmas On Campus</span>
+                    </div>
+                    <span class="meta">Dayton, OH | December 2023 – Present</span>
+                </div>
+                <ul>
+                    <li>Participate in the University of Dayton's annual celebration, creating joyful and memorable experiences for children from the Dayton community.</li>
+                    <li>Plan and lead interactive activities with assigned children, fostering a fun and engaging environment.</li>
+                </ul>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Alexis Rich. Designed for Web & Professional Use.</p>
+    </footer>
+
+</body>
+</html>
